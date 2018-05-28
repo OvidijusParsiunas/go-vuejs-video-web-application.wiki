@@ -12,3 +12,7 @@ https://github.com/minio/minio-go-media-player
 
 Audio-player using GO:
 https://github.com/nf/goplayer/
+
+Cache bytes using GO:
+https://github.com/coocood/freecache
+https://github.com/allegro/bigcache
