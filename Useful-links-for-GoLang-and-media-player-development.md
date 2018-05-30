@@ -1,3 +1,6 @@
+Go Cheat Sheet:
+https://github.com/a8m/go-lang-cheat-sheet
+
 Managing source code:
 https://golang.org/cmd/go/
 
