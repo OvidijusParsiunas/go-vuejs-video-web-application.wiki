@@ -1,4 +1,4 @@
-Go Cheat Sheet:
+Go cheat sheet:
 https://github.com/a8m/go-lang-cheat-sheet
 
 Managing source code:
